@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="01-MyStringCollection/01-MyStringCollection.csproj" />
+  <Project Path="02-EvenNumberCollection/02-EvenNumberCollection Using Yeild.csproj" />
+  <Project Path="03-EvenNumberCollectionUsingIEnumerator/03-EvenNumberCollectionUsingIEnumerator.csproj" Id="19276e60-2488-4f62-99b3-4227f6b1f274" />
+</Solution>
